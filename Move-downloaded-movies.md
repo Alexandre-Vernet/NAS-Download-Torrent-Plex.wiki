@@ -6,4 +6,4 @@ To execute this script, run the command
 sh /volume1/home/Alex/move-downloaded-movies.sh
 ```
 
-This script is running every 10 minutes (see [Cron page](https://github.com/Alexandre-Vernet/NAS/wiki/Cron)).
+It's also running in a cron (see [Cron page](https://github.com/Alexandre-Vernet/NAS/wiki/Cron)).
