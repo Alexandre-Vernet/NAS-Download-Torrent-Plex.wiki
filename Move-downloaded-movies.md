@@ -1,7 +1,7 @@
 You can run the shell script `/volume1/home/Alex/move-downloaded-movies.sh` that will move all the movies from `/volume1/Download/Transmission/complete/` to `/volume1/home/Alex/Films`.
 
 To execute this script, run the command 
-```sh
+```shell
 sh /volume1/home/Alex/move-downloaded-movies.sh
 ```
 
