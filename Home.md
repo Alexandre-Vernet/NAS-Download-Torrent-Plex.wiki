@@ -1,3 +1,6 @@
+![Screenshot_3](https://user-images.githubusercontent.com/72151831/209315492-d026a83a-21e6-4537-9b07-1d821c351a1e.png)
+
+
 This project is created to automate torrent download for movies and series and display them in a interface on an NAS server.
 It gonna : 
 1. Download movies / series via torrent
