@@ -7,11 +7,3 @@ It gonna :
 2. Group downloaded content in a folder named "Films"
 3. List all the movies in an interface that can search, show miniature, synopsis, actors, etc
 4. Share the App and your movies to the LAN / WAN
-
-
-# Table of content (order by step)
-1. [Plex](https://github.com/Alexandre-Vernet/NAS/wiki/Plex)
-2. [SSH](https://github.com/Alexandre-Vernet/NAS/wiki/SSH)
-3. [Download movies series](https://github.com/Alexandre-Vernet/NAS/wiki/Download-movies---series)
-4. [Move downloaded movies](https://github.com/Alexandre-Vernet/NAS/wiki/Move-downloaded-movies)
-5. [Cron](https://github.com/Alexandre-Vernet/NAS/wiki/Cron)
