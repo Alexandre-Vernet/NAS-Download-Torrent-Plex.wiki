@@ -1,14 +1,12 @@
-# SSH
-
-## Connect to the server
-To connect to the NAS server, you can run the command
+# Connect to the server
+To connect to a linux server via SSH, you can run the command
 ```sh
 ssh [USER]@[IP]
 ```
 
 It gonna start an SSH session using the port **13**.
 
-## Connect to the server with an ssh key
+# Connect to the server with an ssh key
 You can connect to the server without password if you add an ssh-key to the server using the following commands :
 
 1. Generate an ssh-key on your computer
