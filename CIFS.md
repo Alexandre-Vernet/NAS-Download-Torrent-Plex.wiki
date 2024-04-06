@@ -1,6 +1,6 @@
 # Mount the folder
 
-Since your servers are connected, we can mount the "Films" folder from the NAS to the VPS. It's like a windows shortcut : you can read and write files from the VPS.
+Since your servers are connected, we can mount the "Films" folder from the NAS to the VPS. It's like a windows shortcut : you can read and write files from the VPS. (You may need to share your folder on the NAS (On Asustor, you can connect to your NAS, open a folder an go to "shared link", then, add the folder you want to share)
 
 Run the command from the VPS
 ```
