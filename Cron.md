@@ -4,5 +4,5 @@ You can found the cron file in `/volume0/usr/builtin/etc/crontabs/root` file.
 
 
 ```shell
-*/10 * * * * sh /volume1/home/Alex/move-downloaded-movies.sh
+*/3 * * * * sh /volume1/home/Alex/move-downloaded-movies.sh
 ```
