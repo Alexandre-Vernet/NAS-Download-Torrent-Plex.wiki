@@ -9,7 +9,11 @@ tailescale status
 
 Run the command from the VPS
 ```
- sudo mount -t cifs //[VPN NAS IP]/[SOURCE PATH] [DESTINATION PATH] -o username=[USERNAME],vers=3.0
+ sudo mount -t cifs //[VPN NAS IP]/Home/Films /etc/Plex/Films -o username=[USERNAME],vers=3.0
 ```
 
+Then, you can list the movies with the command
+```
+ls -l /etc/Plex/Films
+```
 Now, you should be able to see all the movies present on the NAS.
