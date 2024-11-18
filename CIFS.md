@@ -4,7 +4,7 @@ Since your servers are connected, we can mount the "Films" folder from the NAS t
 
 Run the command from the VPS
 ```
- sudo mount -t cifs //[NAS IP]/[SOURCE PATH] [DESTINATION PATH] -o username=[USERNAME],vers=3.0
+ sudo mount -t cifs //[VPN NAS IP]/[SOURCE PATH] [DESTINATION PATH] -o username=[USERNAME],vers=3.0
 ```
 
 Now, you should be able to see all the movies present on the NAS.
