@@ -9,7 +9,7 @@ tailescale status
 
 Run the command from the VPS
 ```
- sudo mount -t cifs //[VPN NAS IP]/Home/Films /etc/Plex/Films -o username=[USERNAME],vers=3.0
+sudo mount -t cifs //[VPN NAS IP]/Home/Films /etc/Plex/Films -o username=[USERNAME],vers=3.0
 ```
 
 Then, you can list the movies with the command
