@@ -12,7 +12,6 @@ tailscale login
 ```
 
 
-
 ```
 tailscale status
 ```
