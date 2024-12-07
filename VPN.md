@@ -5,3 +5,14 @@ Tailscale can do that. You need to install it on the NAS and on your VPS. Connec
 Once done, try to ping your target with the IP given IP by Tailscale.
 
 If it's work, you can go to next step
+
+
+```
+tailscale login
+```
+
+
+
+```
+tailscale status
+```
