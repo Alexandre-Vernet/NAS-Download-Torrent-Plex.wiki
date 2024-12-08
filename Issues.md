@@ -10,3 +10,5 @@ Check permission
 sudo chown -R 1000:1000 /etc/Plex/Films
 sudo chmod -R 755 /etc/Plex/Films
 ```
+
+Restart stack & container
